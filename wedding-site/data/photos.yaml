@@ -1,0 +1,21 @@
+# Put image files in static/images/ and list them here.
+# hero: one large photo at the top of the home page (leave empty to hide).
+# gallery: a grid of photos (leave as [] to hide the section).
+#
+# Example:
+# hero:
+#   file: hero.jpg
+#   alt: The two of us on a hillside at sunset
+# gallery:
+#   - file: photo1.jpg
+#     alt: Hiking in the mountains
+#     caption: Where we met
+
+hero:
+  file: beach_photo.jpg
+  alt: The two of us on the beach.
+
+gallery:
+  - file: omaha_disc_golf.jpg
+    alt: Disc golf in Omaha.
+    caption: Where we disc golfed!

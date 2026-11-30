@@ -1,0 +1,193 @@
+:root {
+  --paper: #faf7f2;
+  --ink: #2f2a26;
+  --muted: #7a7068;
+  --gold: #b08d57;
+  --accent: #5b1f2b; /* deep burgundy; try #1f2f4d for navy */
+  --rule: #e3d9c8;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-size: 1.25rem;
+  line-height: 1.7;
+}
+
+/* Header */
+.hero {
+  text-align: center;
+  padding: 4rem 1.5rem 1.5rem;
+}
+.eyebrow {
+  font-family: "Cormorant SC", Georgia, serif;
+  letter-spacing: 0.25em;
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin: 0 0 1rem;
+}
+.hero h1 {
+  font-weight: 500;
+  font-size: clamp(2.4rem, 8vw, 4.2rem);
+  line-height: 1.1;
+  color: var(--accent);
+  margin: 0 0 0.75rem;
+}
+.date {
+  font-family: "Cormorant SC", Georgia, serif;
+  letter-spacing: 0.3em;
+  font-size: 1.2rem;
+  margin: 0;
+}
+.place {
+  font-style: italic;
+  color: var(--muted);
+  margin: 0.25rem 0 0;
+}
+
+/* Ornamental divider */
+.ornament {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  max-width: 14rem;
+  margin: 1.75rem auto;
+  color: var(--gold);
+}
+.ornament::before,
+.ornament::after {
+  content: "";
+  flex: 1;
+  border-top: 1px solid var(--gold);
+}
+
+/* Nav */
+nav a {
+  font-family: "Cormorant SC", Georgia, serif;
+  letter-spacing: 0.2em;
+  text-decoration: none;
+  color: var(--ink);
+  margin: 0 0.9rem;
+  padding-bottom: 0.2rem;
+  border-bottom: 1px solid transparent;
+}
+nav a:hover { border-bottom-color: var(--gold); }
+
+/* Content */
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1rem 1.5rem 2rem;
+}
+section { margin-bottom: 3rem; }
+section h2 {
+  text-align: center;
+  font-family: "Cormorant SC", Georgia, serif;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  color: var(--accent);
+  font-size: 1.6rem;
+  margin: 0 0 1.5rem;
+}
+
+/* Schedule */
+.schedule { list-style: none; padding: 0; margin: 0; }
+.schedule li {
+  text-align: center;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.schedule li:last-child { border-bottom: 0; }
+.schedule strong {
+  display: block;
+  font-family: "Cormorant SC", Georgia, serif;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  color: var(--gold);
+}
+.details { color: var(--muted); font-style: italic; font-size: 1.05rem; }
+
+/* Schedule days */
+.day { margin-bottom: 2.5rem; }
+.day:last-child { margin-bottom: 0; }
+.day h3 {
+  text-align: center;
+  font-weight: 500;
+  font-size: 1.6rem;
+  color: var(--accent);
+  margin: 0 0 0.5rem;
+}
+.day h3 span {
+  display: block;
+  font-family: "Cormorant SC", Georgia, serif;
+  letter-spacing: 0.2em;
+  font-size: 1rem;
+  color: var(--muted);
+}
+.day h3::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  margin: 0.75rem auto 0;
+  border-top: 1px solid var(--gold);
+}
+
+/* FAQ */
+details { border-bottom: 1px solid var(--rule); padding: 0.9rem 0; }
+summary {
+  cursor: pointer;
+  list-style: none;
+  font-weight: 600;
+  color: var(--accent);
+}
+summary::-webkit-details-marker { display: none; }
+summary::before { content: "+ "; color: var(--gold); }
+details[open] summary::before { content: "\2212  "; }
+details p { margin: 0.6rem 0 0; color: var(--ink); }
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 0 1.5rem 3rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* Photos */
+.hero-photo {
+  margin: 0 0 3rem;
+}
+.hero-photo img,
+.gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #fff;
+  padding: 0.5rem;
+  border: 1px solid var(--rule);
+  box-shadow: 0 2px 10px rgba(47, 42, 38, 0.08);
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+.gallery figure { margin: 0; }
+.gallery img {
+  aspect-ratio: 4 / 5;
+  object-fit: cover; /* crops to a uniform shape; remove this and aspect-ratio to show full photos */
+}
+.gallery figcaption {
+  text-align: center;
+  font-style: italic;
+  color: var(--muted);
+  font-size: 1.05rem;
+  margin-top: 0.4rem;
+}
+@media (max-width: 30rem) {
+  .gallery { grid-template-columns: 1fr; }
+}

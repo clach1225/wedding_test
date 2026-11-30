@@ -1,0 +1,15 @@
+- day: Friday
+  date: "April 17th, 2027"
+  events:
+    - time: "7:00 PM"
+      title: Welcome dinner
+      details: Location - TBD, Jacksonville, FL.  Casual attire.  Please RSVP by March 1st, 2027.
+- day: Saturday
+  date: "April 18th, 2027"
+  events:
+    - time: "5:00 PM"
+      title: Ceremony
+      details: Location - 7th Ave S Beach.
+    - time: "6:00 PM"
+      title: Dinner & Reception
+      details: Location - 436 7th Ave S, Jacksonville Beach, FL.

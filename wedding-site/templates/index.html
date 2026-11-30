@@ -1,0 +1,51 @@
+{% extends "_base.html" %}
+
+{% block content %}
+{% if photos.hero %}
+<figure class="hero-photo">
+  <img src="/static/images/{{ photos.hero.file }}" alt="{{ photos.hero.alt }}">
+</figure>
+{% endif %}
+
+<section>
+  <h2>Schedule</h2>
+  {% for day in schedule %}
+  <div class="day">
+    <h3>{{ day.day }}<span>{{ day.date }}</span></h3>
+    <ul class="schedule">
+      {% for item in day.events %}
+      <li>
+        <strong>{{ item.time }}</strong>
+        {{ item.title }}
+        {% if item.details %}<br><span class="details">{{ item.details }}</span>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endfor %}
+</section>
+
+{% if photos.gallery %}
+<section>
+  <h2>Our Story</h2>
+  <div class="gallery">
+    {% for photo in photos.gallery %}
+    <figure>
+      <img src="/static/images/{{ photo.file }}" alt="{{ photo.alt }}" loading="lazy">
+      {% if photo.caption %}<figcaption>{{ photo.caption }}</figcaption>{% endif %}
+    </figure>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<section>
+  <h2>FAQ</h2>
+  {% for entry in faq %}
+  <details>
+    <summary>{{ entry.question }}</summary>
+    <p>{{ entry.answer }}</p>
+  </details>
+  {% endfor %}
+</section>
+{% endblock %}
