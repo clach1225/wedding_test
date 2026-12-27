@@ -1,0 +1,14 @@
+intro: "We've gathered a few places to stay near the venue. Book early, as rooms can fill up."
+hotels:
+  - name: Four Points by Sheraton Jacksonville Beachfront
+    description: Close hotel that is right on the beach.
+    distance: "5 minutes from our house."
+    url: "https://www.marriott.com/en-us/hotels/jaxbf-four-points-jacksonville-beachfront/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
+  - name: Element By Marriott Jacksonville Beach
+    description: Close hotel in Jacksonville Beach, also 5 min from our house. 
+    distance: "15 minutes from the venue"
+    url: "https://www.marriott.com/en-us/hotels/jaxeb-element-jacksonville-beach/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
+  - name: Hotel Palms
+    description: A great location for Atlantic Beach life, great coffee shop onsite!
+    distance: "10 minutes from our house."
+    url: "https://www.thehotelpalms.com/"

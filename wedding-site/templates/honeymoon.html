@@ -1,0 +1,24 @@
+{% extends "_base.html" %}
+
+{% block title %}Donate To Honeymoon &ndash; {{ site.names }}{% endblock %}
+
+{% block content %}
+<section class="honeymoon" style="text-align:center;">
+  <h2>Donate To Honeymoon</h2>
+  <p class="intro" style="color:#7a7068; font-style:italic;">{{ honeymoon.message }}</p>
+
+  {% if honeymoon.venmo_user %}
+  <p>
+    <a class="button" href="https://venmo.com/u/{{ honeymoon.venmo_user }}" target="_blank" rel="noopener"
+       style="display:inline-block; text-decoration:none; letter-spacing:0.2em; color:#5b1f2b; border:1px solid #b08d57; padding:0.5rem 1.5rem;">Give via Venmo</a>
+  </p>
+  {% endif %}
+
+  {% if honeymoon.qr_image %}
+  <figure class="qr" style="margin:1.5rem 0 0;">
+    <img src="/static/images/{{ honeymoon.qr_image }}" alt="Venmo QR code"
+         style="display:block; width:100%; max-width:16rem; height:auto; margin:0 auto; border:0.5rem solid #fff; outline:1px solid #e3d9c8;">
+  </figure>
+  {% endif %}
+</section>
+{% endblock %}

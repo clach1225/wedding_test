@@ -191,3 +191,51 @@ footer {
 @media (max-width: 30rem) {
   .gallery { grid-template-columns: 1fr; }
 }
+
+/* Video */
+.video { margin: 0 0 1.25rem; }
+.video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #000;
+  border: 0.5rem solid #fff;
+  outline: 1px solid var(--rule);
+  box-shadow: 0 2px 10px rgba(47, 42, 38, 0.08);
+}
+.video figcaption {
+  text-align: center;
+  font-style: italic;
+  color: var(--muted);
+  font-size: 1.05rem;
+  margin-top: 0.4rem;
+}
+
+/* Hotels and honeymoon pages */
+.intro { text-align: center; color: var(--muted); font-style: italic; margin-bottom: 2rem; }
+.hotel { text-align: center; padding: 1.5rem 0; border-bottom: 1px solid var(--rule); }
+.hotel:last-child { border-bottom: 0; }
+.hotel h3 { font-weight: 500; font-size: 1.5rem; color: var(--accent); margin: 0 0 0.25rem; }
+.meta { font-family: "Cormorant SC", Georgia, serif; letter-spacing: 0.15em; color: var(--gold); margin: 0 0 0.5rem; }
+.honeymoon { text-align: center; }
+.button {
+  display: inline-block;
+  font-family: "Cormorant SC", Georgia, serif;
+  letter-spacing: 0.2em;
+  text-decoration: none;
+  color: var(--accent);
+  border: 1px solid var(--gold);
+  padding: 0.5rem 1.5rem;
+}
+.button:hover { background: var(--accent); color: var(--paper); border-color: var(--accent); }
+.qr { margin: 1.5rem 0 0; }
+.qr img,
+.honeymoon img {
+  display: block;
+  width: 100%;
+  max-width: 16rem;
+  height: auto;
+  margin: 1.5rem auto 0;
+  border: 0.5rem solid #fff;
+  outline: 1px solid var(--rule);
+}

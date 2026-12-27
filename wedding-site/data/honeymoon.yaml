@@ -1,0 +1,6 @@
+message: "If you are feeling generous and would like to contribute to our honeymoon, we'd be so grateful! You can send us a gift on Venmo at @clach"
+link: "https://venmo.com/code?user_id=1854837360689152396&created=1798329456"
+# Your Venmo username, without the @
+venmo_user: "clach"
+# Optional: a QR code image saved in static/images/ (leave empty to hide)
+qr_image: "venmo.jpg"

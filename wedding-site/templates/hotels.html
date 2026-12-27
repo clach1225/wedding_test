@@ -1,0 +1,20 @@
+{% extends "_base.html" %}
+
+{% block title %}Where to Stay &ndash; {{ site.names }}{% endblock %}
+
+{% block content %}
+<section>
+  <h2>Where to Stay</h2>
+  {% if hotels.intro %}<p class="intro">{{ hotels.intro }}</p>{% endif %}
+
+  {% for hotel in hotels.hotels %}
+  <article class="hotel">
+    <h3>{{ hotel.name }}</h3>
+    {% if hotel.distance %}<p class="meta">{{ hotel.distance }}</p>{% endif %}
+    <p>{{ hotel.description }}</p>
+    {% if hotel.rate_note %}<p class="details">{{ hotel.rate_note }}</p>{% endif %}
+    {% if hotel.url %}<p><a class="button" href="{{ hotel.url }}" target="_blank" rel="noopener">Visit website</a></p>{% endif %}
+  </article>
+  {% endfor %}
+</section>
+{% endblock %}
